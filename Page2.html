@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+    <script src="script.js" defer></script>
+    <script src="menu.js" defer></script>
+    <title>Menu | Star Biryani</title>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="header-content">
+                <a class="brand" href="index.html" aria-label="Star Biryani home">
+                    <img class="brand-logo" src="star-baryani-logo.png" alt="Star Baryani logo">
+                    <div class="brand-copy">
+                        <h1><span class="brand-star">Star</span> <span class="brand-baryani">Biryani</span></h1>
+                        <p class="brand-caption">TASTE OF LUXURY</p>
+                    </div>
+                </a>
+
+                <nav class="header-actions" aria-label="Site pages">
+                    <a class="page-button" href="index.html">HOME</a>
+                    <a class="page-button" href="Page2.html" aria-current="page">MENU</a>
+                    <a class="page-button" href="https://www.google.com/maps/place/XentroMall+Antipolo/@14.616965,121.1330881,17z/data=!3m1!4b1!4m6!3m5!1s0x3397b90042a461b7:0x97448a7c6500745e!8m2!3d14.6169598!4d121.135663!16s%2Fg%2F11w57w3t_n?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">LOCATION</a>
+                    <a class="page-button" href="Page3.html">ABOUT US</a>
+                    <a class="page-button" href="Page4.html">ORDER</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="menu-hero">
+            <div class="menu-intro-container">
+                <p class="menu-kicker">Freshly prepared, warmly served</p>
+                <p class="menu-intro-brand">Star Biryani</p>
+                <h1 class="menu-intro-title">The Indian Taste Starts Here</h1>
+                <p class="menu-intro-description">Start with fragrant chicken biryani, creamy butter chicken, crisp samosas, or a sharing bundle. Every item is prepared for a good meal at home, at the mall, or around the family table.</p>
+                <a class="menu-jump-button" href="#menu-heading">Our Menu</a>
+            </div>
+        </section>
+
+        <section class="menu-section" aria-labelledby="menu-heading">
+            <div class="menu-heading-row">
+                <h3 id="menu-heading"><span class="menu-heading-light">What would you like</span> <span class="menu-heading-gold">today?</span></h3>
+            </div>
+
+            <div class="menu-filters" role="group" aria-label="Filter menu">
+                <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All</button>
+                <button class="filter-button" type="button" data-filter="biryani" aria-pressed="false">Biryani</button>
+                <button class="filter-button" type="button" data-filter="curry" aria-pressed="false">Curries</button>
+                <button class="filter-button" type="button" data-filter="snacks" aria-pressed="false">Snacks</button>
+                <button class="filter-button" type="button" data-filter="bundles" aria-pressed="false">Bundles</button>
+            </div>
+
+            <div class="menu-container">
+                <span class="menu-container-star" aria-hidden="true">✦</span>
+                <div class="menu-grid">
+                    <article class="menu-card" data-category="biryani">
+                        <div class="menu-card-image">
+                            <img src="935709685_122123146635540412_7436191366810156978_n.jpg" alt="Star Biryani regular menu">
+                            <span class="menu-badge">Signature</span>
+                            <button type="button" aria-label="View full Star Biryani menu"></button>
+                        </div>
+                        <div class="menu-card-body">
+                            <h4><span class="menu-title-light">Star</span> <span class="menu-title-gold">Biryani</span></h4>
+                            <p>Chicken biryani, butter chicken, pani puri, samosa, empanada, and drinks.</p>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="curry">
+                        <div class="menu-card-image">
+                            <img src="935150132_122122933443540412_8965355154218376690_n.jpg" alt="Star Biryani menu showing chicken biryani and butter chicken">
+                            <span class="menu-badge">Popular</span>
+                            <button type="button" aria-label="View full Chicken Selection menu"></button>
+                        </div>
+                        <div class="menu-card-body">
+                            <h4><span class="menu-title-light">Chicken</span> <span class="menu-title-gold">Selection</span></h4>
+                            <p>Chicken biryani with Java rice and butter chicken with Java rice.</p>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="snacks">
+                        <div class="menu-card-image">
+                            <img src="933324687_122122319283540412_4142112038434155134_n.jpg" alt="Star Biryani snack packages">
+                            <span class="menu-badge">Bite-sized</span>
+                            <button type="button" aria-label="View full snack packages menu"></button>
+                        </div>
+                        <div class="menu-card-body">
+                            <h4><span class="menu-title-light">Snack</span> <span class="menu-title-gold">Packages</span></h4>
+                            <p>Samosas and empanadas in family, merienda, and chicken empanada packages.</p>
+                        </div>
+                    </article>
+
+                <article class="menu-card" data-category="bundles">
+                    <div class="menu-card-image">
+                        <img src="933279189_122122319271540412_6386731457756307080_n.jpg" alt="Christmas sharing bundle selection">
+                        <span class="menu-badge">Sharing</span>
+                        <button type="button" aria-label="View full Christmas bundles menu"></button>
+                    </div>
+                    <div class="menu-card-body">
+                        <h4><span class="menu-title-light">Christmas</span> <span class="menu-title-gold">Bundles</span></h4>
+                        <p>Santa sharing, family, and Star bundles for every size of gathering.</p>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="bundles">
+                    <div class="menu-card-image">
+                        <img src="937777337_122122301595540412_396406912757151470_n.jpg" alt="Christmas meal bundles and snack packages">
+                        <span class="menu-badge">Pre-Order</span>
+                        <button type="button" aria-label="View full festive meals menu"></button>
+                    </div>
+                    <div class="menu-card-body">
+                        <h4><span class="menu-title-light">Festive</span> <span class="menu-title-gold">Meals</span></h4>
+                        <p>Meal bundles, snack packs, and packages for Christmas celebrations.</p>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="biryani">
+                    <div class="menu-card-image">
+                        <img src="936197508_122121672237540412_1757072943638781006_n.jpg" alt="Christmas feast chicken biryani and butter chicken">
+                        <span class="menu-badge">Christmas</span>
+                        <button type="button" aria-label="View full Christmas feast menu"></button>
+                    </div>
+                    <div class="menu-card-body">
+                        <h4><span class="menu-title-light">Christmas</span> <span class="menu-title-gold">Feast</span></h4>
+                        <p>Chicken biryani and butter chicken Java rice, made for the season.</p>
+                    </div>
+                </article>
+            </div>
+            </div>
+        </section>
+    </main>
+    <dialog class="menu-detail-dialog" aria-labelledby="menu-detail-title">
+        <button class="menu-detail-close" type="button" aria-label="Close menu details">×</button>
+        <img class="menu-detail-image" src="" alt="">
+        <div class="menu-detail-content">
+            <p class="menu-detail-category"></p>
+            <h2 id="menu-detail-title"></h2>
+            <p class="menu-detail-description"></p>
+        </div>
+    </dialog>
+    <script>
+        const menuJumpButton = document.querySelector(".menu-jump-button");
+        const menuHeading = document.querySelector("#menu-heading");
+
+        menuJumpButton.addEventListener("click", (event) => {
+            event.preventDefault();
+
+            const headerOffset = 140;
+            const startPosition = window.scrollY;
+            const targetPosition =
+                menuHeading.getBoundingClientRect().top +
+                window.scrollY -
+                headerOffset;
+            const distance = targetPosition - startPosition;
+            const duration = 1400;
+            let startTime = null;
+
+            function easeInOutCubic(time) {
+                if (time < 0.5) {
+                    return 4 * time * time * time;
+                }
+
+                return 1 - Math.pow(-2 * time + 2, 3) / 2;
+            }
+
+            function animateScroll(currentTime) {
+                if (startTime === null) {
+                    startTime = currentTime;
+                }
+
+                const elapsed = currentTime - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+                window.scrollTo(0, startPosition + distance * easeInOutCubic(progress));
+
+                if (elapsed < duration) {
+                    window.requestAnimationFrame(animateScroll);
+                }
+            }
+
+            window.requestAnimationFrame(animateScroll);
+        });
+    </script>
+</body>
+</html>
